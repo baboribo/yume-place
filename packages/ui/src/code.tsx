@@ -1,4 +1,5 @@
 import { type JSX } from "react";
+import '../index.css'
 
 export function Code({
   children,
